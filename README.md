@@ -2,7 +2,7 @@
 
 **A neural network reads a handwritten 7 as a 1. Can we fix that mistake and still recognize a real 1?**
 
-[**Open in Google Colab**](https://colab.research.google.com/github/Syed-Lateef/backpropogation/blob/main/backpropogation.ipynb) · [Read the notebook on GitHub](backpropogation.ipynb)
+[**Open in Google Colab**](https://colab.research.google.com/github/Syed-Lateef/backpropagation/blob/main/backpropagation.ipynb) · [Read the notebook on GitHub](backpropagation.ipynb)
 
 In Colab, choose **Runtime → Run all**. A CPU is enough. To follow each calculation at your own pace, press **Shift + Enter** one cell at a time.
 
@@ -14,7 +14,7 @@ Download the repository using **Code → Download ZIP**, extract it, and run the
 
 ```bash
 python -m pip install jupyterlab numpy matplotlib
-python -m jupyter lab backpropogation.ipynb
+python -m jupyter lab backpropagation.ipynb
 ```
 
 ## Check your results
