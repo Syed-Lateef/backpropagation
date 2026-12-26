@@ -1,4 +1,4 @@
-# Backpropogation Will Finally Make Sense After This
+# Backpropagation from Scratch with NumPy
 
 **A neural network reads a handwritten 7 as a 1. Can we fix that mistake and still recognize a real 1?**
 
