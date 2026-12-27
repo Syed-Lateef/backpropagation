@@ -2,6 +2,8 @@
 
 **A neural network reads a handwritten 7 as a 1. Can we fix that mistake and still recognize a real 1?**
 
+[![Watch the backpropagation walkthrough on YouTube](https://i.ytimg.com/vi/mSCYGKGXeXo/maxresdefault.jpg)](https://youtu.be/mSCYGKGXeXo)
+
 [**Watch on YouTube**](https://youtu.be/mSCYGKGXeXo) · [**Open in Google Colab**](https://colab.research.google.com/github/Syed-Lateef/backpropagation/blob/main/backpropagation.ipynb) · [Read the notebook on GitHub](backpropagation.ipynb)
 
 In Colab, choose **Runtime → Run all**. A CPU is enough. To follow each calculation at your own pace, press **Shift + Enter** one cell at a time.
