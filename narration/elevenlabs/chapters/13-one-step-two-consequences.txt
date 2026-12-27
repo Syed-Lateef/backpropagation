@@ -1,0 +1,21 @@
+[curious] We have the gradients. For every weight and bias, subtract the learning rate times its gradient. Watch four of them.
+
+A rate of point zero zero five. Subtract a negative, and the gold weight rises to about point one four four.
+
+Seven’s bias also has a negative gradient. It rises too.
+
+The weight to one has a positive gradient. It goes down.
+
+One layer back, the smaller gradient gives us a smaller change.
+
+[confident] These are four examples. Apply every update together. One step.
+
+Same seven. New settings. One forward pass to check. No second update.
+
+[excited] Seven! From thirty-two percent to almost a hundred.
+
+The loss is a thousand times smaller. Wait.
+
+What about our real one? Try it with those same updated weights.
+
+[concerned] Seven again. We broke the one! We checked the one after those four small steps. But did it get a say in any of them?

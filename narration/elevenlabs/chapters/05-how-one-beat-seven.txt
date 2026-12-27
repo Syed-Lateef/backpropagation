@@ -1,0 +1,21 @@
+One signal goes to ten digits. Let’s follow two of those wires.
+
+This wire multiplies the signal by point three four. That adds about one and a half to one’s score.
+
+Same signal. A smaller weight. Seven gets just over half a point. This neuron actually helps one more.
+
+Each digit adds thirty-six contributions and its own bias. These raw scores are called logits. One leads.
+
+Can we turn those ten scores into probabilities just by dividing by their sum?
+
+The sum is negative. That gives one a negative chance. Zero gets more than a hundred percent!
+
+Try raising e to each score. Even a negative power is positive, and the biggest score still gives the biggest number.
+
+Add those ten positive numbers. Call their total Z.
+
+Seven’s share of that total is thirty-two point three four percent.
+
+All ten now add up to a hundred percent. That conversion is called softmax.
+
+Now check the label. It says seven. Keep your eye on that row.

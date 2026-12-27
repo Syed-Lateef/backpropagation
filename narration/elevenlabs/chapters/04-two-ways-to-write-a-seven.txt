@@ -1,0 +1,15 @@
+[curious] Both are sevens. Only one has a crossbar. Could the same neuron respond differently to these two drawings?
+
+Keep the weights and biases fixed. Let’s see what changes.
+
+Watch its neighbour, twenty-seven. On our first seven, the total is negative. The neuron sends zero. It adds nothing to the next layer.
+
+Keep the settings exactly the same. Change only the handwriting. Now the total is positive, so it passes through unchanged.
+
+Below zero, the output stays flat. Above zero, it follows the input. Different pictures can activate different neurons. This rule is ReLU.
+
+Did twenty-seven spot that middle line? These two pictures can’t tell us. We only know its response changed.
+
+Now an example. Keep the incoming products fixed at minus a half. Add a bias of one. The total crosses zero. The neuron switches on.
+
+Back to our original seven. Twenty-six had a positive total. It passes that four point five five straight through. We’ll call that signal a.

@@ -1,0 +1,11 @@
+[curious] Here’s a simpler loss curve. I’ll tell you the loss is four. Should the weight go up or down? Look at these two points.
+
+Same height. Opposite moves. What tells them apart? The slope of the line touching the curve.
+
+[curious] Stay at the left point. Subtract three from the weight, then square the result.
+
+At one, the line slopes down to the right.
+
+Differentiate the square. Twice the bracket. Put in one, and our slope is minus four.
+
+A larger weight will lower this loss. How far should we go?

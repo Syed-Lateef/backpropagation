@@ -1,0 +1,23 @@
+Here are six of the sevens it practiced on. Same digit, six different styles.
+
+[curious] And here’s the one we set aside. Its handwriting never helped choose a weight.
+
+That was a replay. Back to the weights that got both pictures right. Five thousand one hundred and twenty pictures, plus our pair.
+
+Freeze the weights. Can it read this seven?
+
+One. Getting two pictures right didn’t teach it every way to write a seven.
+
+We’re at five thousand one hundred and twenty-two pictures. Here’s the next group. Average their losses. Work backwards. One update. Now we’re past thirty thousand. Different handwriting, different mistakes. Same three steps. Look at the last group. Just ninety-four pictures. Divide by ninety-four. One last backward pass. One update. Sixty thousand pictures.
+
+Bring back the exact same unseen seven. No learning this time. Just a prediction.
+
+[excited] Seven! Ninety-nine point eight percent. That’s how sure it was about this one drawing.
+
+How often is it right? On ten thousand unseen pictures, it got nine thousand four hundred and sixty-six right. That’s almost ninety-five percent accuracy.
+
+[warmly] Our original challenge. Can it read both pictures now? Yes.
+
+Our first seven went from three, to one, to seven. Look at the gold wire. Nobody told it which way to turn.
+
+[warmly] We only told it what was on the page. Backpropagation worked out how each weight and bias mattered. Gradient descent made the change.

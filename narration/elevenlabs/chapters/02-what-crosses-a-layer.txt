@@ -1,0 +1,11 @@
+Start here. Our handwritten seven is a grid, twenty-eight little squares on each side.
+
+Black is zero. White is one. This square is almost white, so it sends almost one.
+
+That gives us seven hundred and eighty-four numbers.
+
+The picture travels forward, layer by layer. That’s the forward pass. The first layer gets pixel brightness. What comes next?
+
+Just the numbers the first layer worked out. The four layers in between are our hidden layers.
+
+Each dot sends one number. Brighter dots send larger numbers. We call that number its activation.

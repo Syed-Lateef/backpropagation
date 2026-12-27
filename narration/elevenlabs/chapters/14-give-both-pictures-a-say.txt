@@ -1,0 +1,15 @@
+Let’s count both mistakes before we move. Reset to the original weights. Predict both, add their losses and divide by two.
+
+[curious] Now we want to lower the average. We wait for both predictions, then work backwards from that average. The weights are still fixed.
+
+Keep the gold wire into seven. Now change the picture. A higher seven score helps our seven, but hurts the real one.
+
+Averaging the losses averages their gradients too. Seven still gets a boost. One update for both pictures.
+
+[relieved] Check both guesses. Seven. And… one! Both right, with the same weights.
+
+Two pictures. One average loss. One update. That’s a mini-batch.
+
+Look closer. The one slipped from sixty-one percent to fifty-four. A better average can hide a setback.
+
+But could it read someone else’s handwriting? Set this seven aside. It won’t get a vote in training.

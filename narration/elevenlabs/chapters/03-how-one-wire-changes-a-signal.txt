@@ -1,0 +1,13 @@
+Watch forty-nine, in hidden layer three. Its output becomes one input to twenty-six, in the next layer.
+
+Sixty-four wires arrive here. Let’s keep just this one bright.
+
+The number forty-nine sends is the input twenty-six receives. Two point five two five. The wire has its own weight.
+
+Multiply them. About point eight eight gets added at the other end.
+
+Do that on every wire and add the results. That big symbol just means add them all.
+
+The neuron adds one more number of its own. That’s the bias. Call the new total z.
+
+Training can tune all sixty-four weights and this one bias. Those are the parameters.

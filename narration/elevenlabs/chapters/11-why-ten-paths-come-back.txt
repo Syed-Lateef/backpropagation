@@ -1,0 +1,17 @@
+Follow the gold wire into neuron twenty-six. Both its weight and bias affect the sum, z. The slope of loss with respect to z? Delta twenty-six.
+
+Start with the weight. Why sum over ten paths? Because neuron twenty-six sends its signal to every score.
+
+Pick any digit, j. The first factor is its delta. We already found that one. Probability minus target.
+
+Here’s our signal. C holds the other terms. Differentiate with respect to the signal. What’s left? The wire’s weight.
+
+The last factor is the slope of ReLU. Our sum was positive, so that slope is one. Multiply along each path. Then add the paths together.
+
+Take the wire to digit one. Its weight and delta are both positive.
+
+Seven’s weight is positive too. Its negative delta cancels part of one’s contribution.
+
+What about those dots? Eight more wires. Each contributes its own delta times its weight.
+
+Add all ten. We get positive point zero eight one five. That’s delta for twenty-six.

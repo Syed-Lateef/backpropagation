@@ -24,3 +24,7 @@ python -m jupyter lab backpropagation.ipynb
 The notebook starts with random weights and a fixed seed. Small numerical differences can accumulate during training. The final section uses saved weights from `checkpoints.npz` to reproduce the reference results, including **94.66% test accuracy**. It calculates each prediction from the image pixels.
 
 The first run downloads [MNIST](https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz) by Yann LeCun, Corinna Cortes and Christopher J. C. Burges. Keep `mnist.npz` next to the notebook to reuse it offline.
+
+## Video narration
+
+Read the [full ElevenLabs script](narration/elevenlabs/full-script.txt) or open [one of the 16 chapters](narration/elevenlabs/chapters). The text files include delivery cues like `[curious]` and `[surprised]` and omit timestamps.

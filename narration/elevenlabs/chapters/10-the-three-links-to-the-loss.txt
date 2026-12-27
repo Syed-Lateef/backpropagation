@@ -1,0 +1,53 @@
+Reset to the original mistake. Hold all the weights still.
+
+One loss. Two wires. To lower that loss, should both weights go up?
+
+The update rule needs the slope for each setting. How can we find it without trying every knob?
+
+Turning this weight changes seven’s score. But what does the loss read? Seven’s probability.
+
+That’s the missing link. Weight to score. Score to probability. Probability to loss. Let’s trace those changes backwards.
+
+How fast would the loss change if only this weight moved? That slope is its gradient.
+
+[curious] The gold fraction covers the rest of the trip. The score changes the probability, which changes the loss.
+
+The true digit, t, stays seven. Pick any output, i. Its target is one if it’s seven, zero otherwise.
+
+The weight changes the score. Through softmax, the score changes the loss. Multiply those two slopes. That’s the chain rule.
+
+[curious] Let’s open up that gold fraction. Put the softmax probability into the loss. Z adds up all ten exponentials.
+
+The log turns division into subtraction. Log undoes the exponential, leaving log Z minus the true score.
+
+Change just score i. Hold the other nine fixed. The slope of log Z is one over Z, times the derivative of Z.
+
+Only one exponential in Z depends on that score. Its derivative is itself. Now the term we subtract. The true digit is seven. Raise seven’s score by one. The true score rises by one. The slope is one.
+
+Now change only the score for digit one. Seven’s probability changes, but its score stays fixed. So this slope is zero. Same for the other eight digits.
+
+Compare those slopes with the targets. One for seven, zero everywhere else. They match exactly. That’s y sub i. And that fraction is the softmax probability for digit i.
+
+Probability minus target. We’ll call that slope delta. The weight and bias both use it.
+
+Now follow the wire back to neuron twenty-six. Its signal, a, multiplies the weight. All the other terms stay fixed.
+
+So the slope is a. For this picture, that’s about four and a half.
+
+[thoughtful] Put them together. Delta measures how the loss responds to the score. Multiply by the input to get the weight gradient.
+
+Now, the bias gradient. Add one to the bias and the score rises by one. So the bias gradient is delta itself.
+
+[curious] For seven, the target is one. Our probability minus one gives a negative delta.
+
+Multiply by the signal from twenty-six. The weight gradient is minus three point zero eight one.
+
+And the bias just gets delta. Minus point six seven six six.
+
+Both gradients are negative. Save them. Both settings will go up.
+
+[curious] What about twenty-seven? It sent zero. Multiply delta by zero and that wire’s gradient vanishes for this picture.
+
+[curious] Repeat for the other wires. Thirty-six weight gradients and one bias gradient for seven.
+
+For digit one the target is zero. Same input, positive gradient. Later we’ll raise the gold weight and lower the red one.

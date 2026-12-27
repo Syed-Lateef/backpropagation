@@ -1,0 +1,21 @@
+[curious] What digit is this?
+
+You see a seven.
+
+[surprised] It says one.
+
+Here’s a real one. It gets that right. Can we fix the seven without breaking the one?
+
+Seven got just thirty-two percent. We turn that miss into a penalty called loss.
+
+[curious] Weights sit on wires. Biases belong to neurons. Which way should this gold weight turn?
+
+Backpropagation finds the slopes. This weight should go up.
+
+Now update the weights and biases together.
+
+[surprised] Same seven. One forward pass to check. Still one. But look. The loss fell.
+
+Undo that step. We told it the answer was seven.
+
+[curious] Who told this wire which way to turn?

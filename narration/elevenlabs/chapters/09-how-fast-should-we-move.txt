@@ -1,0 +1,11 @@
+[curious] What if we double the rate? Start at one again. This time we land right at the bottom.
+
+Half worked perfectly for this curve. What if we go even faster? Try one point one.
+
+We went straight past the bottom! The loss is even higher now. A good rate depends on the shape of the loss.
+
+[softly] For our seven, we used a much smaller rate. Three steps brought the loss down, but one still won.
+
+[excited] Step four. Seven wins! Forty-two percent is enough. It only needs to beat the others.
+
+[curious] And the real one? Still right. How did we know which way to turn each weight?

@@ -1,0 +1,17 @@
+Follow that number. Seven got thirty-two point three four percent. What penalty should that earn?
+
+We want a bigger penalty as seven’s chance shrinks. Here’s one choice. Every time that chance halves, add the same amount to the penalty.
+
+A logarithm does exactly that. It asks what power of e gives us this probability. For seven, the power is negative.
+
+Put a minus sign in front and the penalty becomes positive. About one point thirteen.
+
+For one correct label, that’s our cross-entropy loss. A higher probability for seven means a smaller loss.
+
+Replay our first update. Take two more. Three times, it still guesses one. But watch seven’s bar grow as the loss falls.
+
+Rewind those three steps. Same seven, original weights.
+
+We can’t turn the loss down directly. Hold the picture and label fixed. What can we change? The weights and biases.
+
+Turn one weight and the prediction can change. So the loss is a function of that weight.

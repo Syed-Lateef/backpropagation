@@ -1,0 +1,11 @@
+Try a quarter of the slope’s size. That fraction is our learning rate.
+
+Subtract the rate times the slope. Subtracting a negative adds one. Watch the weight move to two.
+
+Loss fell from four to one. Following the slope downhill is called gradient descent.
+
+Read the slope again. It’s half as steep. Same rate, half the step. As we approach the bottom, the steps shrink.
+
+Our last step reached two point eight seven five. Set the slope to zero. The exact minimum? Three.
+
+Our real network has nearly a quarter of a million settings. We’ll use local slopes instead.

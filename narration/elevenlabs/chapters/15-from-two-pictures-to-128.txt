@@ -1,0 +1,21 @@
+A small example. Six pictures, two at a time. What carries over between pairs?
+
+Iteration zero. Predict both, average their losses, work backwards for the gradients, then update once.
+
+Iteration one. New pictures, fresh gradients. We keep the weights and biases we just learned.
+
+Six pictures. Three updates. One full pass through the set is an epoch. You can reshuffle and repeat. Use a separate validation set to decide when to stop.
+
+[curious] How did we get our opening mistake? Rewind to zero practice pictures. The weights started with different random values.
+
+[surprised] Before practice it guessed three. Seven got just five percent.
+
+Fast forward through forty groups of a hundred and twenty-eight. That’s five thousand one hundred and twenty other pictures. Bring our seven back. One again. There’s our opening mistake.
+
+Slow down one of those groups. All a hundred and twenty-eight pictures go forward together. We’ve magnified one eight so you can see its prediction.
+
+The eight is just one picture. Put it back. Gather all a hundred and twenty-eight losses and divide by a hundred and twenty-eight.
+
+Watch where the gold wave starts. At the average. Every picture contributes to each gradient. Keep an eye on the weight. Still fixed.
+
+[thoughtful] We chose a learning rate of point zero seven five for this run. Subtract that rate times the average gradient. One update.

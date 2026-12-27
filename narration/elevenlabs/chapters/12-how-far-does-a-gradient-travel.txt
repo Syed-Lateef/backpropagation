@@ -1,0 +1,43 @@
+Put that number in both lines. Now look at the weight’s other factor.
+
+What did this weight multiply? The signal from forty-nine.
+
+C holds the other products. Only one term contains w. Differentiate. That leaves the input, two point five two five.
+
+Multiply delta by that input. The weight gradient is positive. So which way should this weight move?
+
+[curious] Down. Save that gradient for the update.
+
+Now the bias gradient. We add it once. Its slope is one. So we get the same delta back.
+
+What about its neighbour? Twenty-seven’s sum was negative. ReLU stopped the gradient on this picture.
+
+Could we always let a little through? Another activation, sigmoid, squeezes any sum between zero and one.
+
+Even at its steepest, sigmoid passes back only a quarter of the gradient.
+
+Ten in a row, with unit weights. Less than a millionth gets through.
+
+That’s a vanishing gradient. Here, each active ReLU passes the gradient through unchanged.
+
+Here’s delta for twenty-six. Follow its wire back to forty-nine.
+
+Forty-nine feeds thirty-six neurons. Here, j labels one of them.
+
+Delta times weight. Add all thirty-six products.
+
+ReLU passes the sum through. Put that delta in both lines.
+
+[encouraging] For the weight, multiply by the signal from thirty-one. For the bias, multiply by one.
+
+Follow the wire back to thirty-one. The sum over sixty-four paths is negative. Will ReLU block it?
+
+No. ReLU checks the forward sum. It was positive. Weight gradient? Delta times input. Bias gradient? Delta.
+
+One layer left. Neuron two hundred and twenty-six. Its delta combines a hundred and forty-four paths.
+
+[pleased] This input is the brightness of pixel three hundred. The bias gradient? Still delta. We leave the picture alone.
+
+One label gave us a slope for every weight and bias. Together, those slopes form the gradient.
+
+Four small steps kept both answers right. Could one bigger step do as well? Start from the same weights. Multiply the rate by a hundred.
